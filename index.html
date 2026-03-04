@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Farming Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Smart Farming Assistant</h1>
+        <nav>
+            <a href="#location">Locate</a>
+            <a href="#crops">Crops</a>
+            <a href="#guides">Guides</a>
+            <a href="#community">Community</a>
+        </nav>
+    </header>
+    <main>
+        <section id="location">
+            <h2>Your Location</h2>
+            <div id="map"></div>
+            <p>Based on your location, here are some suitable crops and guides:</p>
+            <ul id="crop-suggestions"></ul>
+        </section>
+        <section id="crops">
+            <h2>Available Crops</h2>
+            <ul id="crops-list"></ul>
+        </section>
+        <section id="guides">
+            <h2>Crop Growing Guides</h2>
+            <ul id="guides-list"></ul>
+        </section>
+        <section id="community">
+            <h2>Connect with Fellow Farmers</h2>
+            <form>
+                <label for="message">Share your experiences or ask questions:</label>
+                <textarea id="message" rows="4"></textarea>
+                <button type="submit">Post</button>
+            </form>
+            <div id="community-feed"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+       <footer>
+        <p>&copy; 2025 . All Rights Reserved. @JoeDevs</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,148 @@
+ const MOCK_DATA = {
+    locations: [
+ {
+            name: 'Nakuru',
+            weather: 'Mild and Rainy',
+            crops: ['maize', 'beans', 'potatoes', 'cabbages', 'tomatoes', 'pyrethrum', 'wheat', 'barley', 'dairy', 'poultry']
+        },
+        {
+            name: 'Trans Nzoia',
+            weather: 'Cool and Wet',
+            crops: ['maize', 'wheat', 'sunflower', 'pyrethrum', 'dairy']
+        },
+        {
+            name: 'Kakamega',
+            weather: 'Hot and Humid',
+            crops: ['tea', 'sugarcane', 'maize', 'beans', 'millet', 'sorghum', 'dairy', 'fish farming']
+        },
+        {
+            name: 'Machakos',
+            weather: 'Dry and Hot',
+            crops: ['green grams', 'pigeon peas', 'cowpeas', 'sorghum', 'millet', 'cassava', 'drought-resistant vegetables', 'mangoes', 'livestock']
+        },
+        {
+            name: 'Nyandarua',
+            weather: 'Cold and Wet',
+            crops: ['potatoes', 'cabbages', 'carrots', 'peas', 'dairy', 'pyrethrum']
+        },
+        {
+            name: 'Mombasa',
+            weather: 'Hot and Humid',
+            crops: ['cassava', 'coconut', 'cashew nuts', 'mangoes', 'fish farming', 'green grams']
+        },
+        {
+            name: 'Kisumu',
+            weather: 'Hot and Wet',
+            crops: ['sugarcane', 'rice', 'maize', 'beans', 'fish farming', 'sorghum', 'millet']
+        },
+        {
+            name: 'Meru',
+            weather: 'Varied (Highlands: Cool/Wet, Lowlands: Dry/Hot)',
+            crops: ['coffee', 'tea', 'maize', 'beans', 'horticulture', 'dairy', 'macadamia', 'miraa']
+        },
+        {
+            name: 'Uasin Gishu',
+            weather: 'Cool and Moderately Wet',
+            crops: ['wheat', 'maize', 'barley', 'dairy', 'pyrethrum', 'potatoes']
+        },
+        {
+            name: 'Kiambu',
+            weather: 'Cool and Wet',
+            crops: ['coffee', 'tea', 'horticulture', 'dairy', 'avocado', 'cabbages', 'potatoes', 'strawberries']
+        },
+        {
+            name: 'Baringo',
+            weather: 'Hot and Dry',
+            crops: ['sorghum', 'millet', 'green grams', 'pigeon peas', 'livestock', 'honey', 'dates', 'simsim']
+        },
+        {
+            name: 'Kajiado',
+            weather: 'Hot and Dry',
+            crops: ['livestock', 'drought-resistant vegetables', 'fodder', 'sorghum', 'green grams']
+        },
+        {
+            name: 'Murang\'a',
+            weather: 'Cool to Warm, Moderately Wet',
+            crops: ['coffee', 'tea', 'horticulture', 'avocado', 'bananas', 'dairy']
+        },
+        {
+            name: 'Nyeri',
+            weather: 'Cool and Wet',
+            crops: ['coffee', 'tea', 'dairy', 'potatoes', 'cabbages', 'carrots', 'horticulture']
+        },
+        {
+            name: 'Kericho',
+            weather: 'Cool and Very Wet',
+            crops: ['tea', 'maize', 'dairy', 'pyrethrum']
+        },
+        {
+            name: 'Kitui',
+            weather: 'Hot and Dry',
+            crops: ['green grams', 'pigeon peas', 'sorghum', 'millet', 'cassava', 'livestock']
+        },
+        {
+            name: 'Embu',
+            weather: 'Varied (Highlands: Cool/Wet, Lowlands: Warm/Dry)',
+            crops: ['coffee', 'tea', 'maize', 'beans', 'dairy', 'macadamia', 'mangoes']
+        },
+        {
+            name: 'Bungoma',
+            weather: 'Warm and Wet',
+            crops: ['sugarcane', 'maize', 'beans', 'coffee', 'dairy']
+        },
+        {
+            name: 'Busia',
+            weather: 'Hot and Humid',
+            crops: ['millet', 'sorghum', 'cassava', 'sweet potatoes', 'fish farming', 'groundnuts']
+        },
+        {
+            name: 'Siaya',
+            weather: 'Hot and Wet',
+            crops: ['rice', 'sugarcane', 'maize', 'beans', 'fish farming', 'cassava']
+        },
+        {
+            name: 'Homa Bay',
+            weather: 'Hot and Wet',
+            crops: ['cotton', 'maize', 'beans', 'fish farming', 'groundnuts', 'sorghum']
+        },
+        {
+            name: 'Migori',
+            weather: 'Hot and Wet',
+            crops: ['tobacco', 'maize', 'sugarcane', 'beans', 'groundnuts', 'finger millet']
+        },
+        {
+            name: 'Narok',
+            weather: 'Varied (Highlands: Cool/Wet, Lowlands: Hot/Dry)',
+            crops: ['wheat', 'barley', 'maize', 'livestock', 'potatoes']
+        },
+        {
+            name: 'Laikipia',
+            weather: 'Dry and Cool',
+            crops: ['wheat', 'barley', 'livestock', 'horticulture', 'potatoes']
+        },
+        {
+            name: 'Isiolo',
+            weather: 'Hot and Very Dry',
+            crops: ['livestock', 'camel milk', 'dates', 'millet', 'sorghum']
+        },
+        {
+            name: 'Marsabit',
+            weather: 'Hot and Very Dry',
+            crops: ['livestock', 'camel milk', 'drought-resistant vegetables', 'dates']
+        },
+        {
+            name: 'Garissa',
+            weather: 'Hot and Very Dry',
+            crops: ['livestock', 'camel milk', 'dates', 'mangoes']
+        },
+        {
+            name: 'Wajir',
+            weather: 'Hot and Very Dry',
+            crops: ['livestock', 'camel milk']
+        },
+        {
+            name: 'Mandera',
+            weather: 'Hot and Very Dry',
+            crops: ['livestock', 'camel milk']
+        }
+    ],
